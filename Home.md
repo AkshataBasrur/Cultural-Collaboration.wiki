@@ -33,25 +33,37 @@ Through this project people from campus can connect to each other and showcase t
 <a href = "https://drive.google.com/open?id=1-j-zqIYv737mAufGfqsA8jQ5bykBJDVT"> Presentation III </a> <br />
 <a href = "https://drive.google.com/open?id=1R_JoY0Vsb6KQlwDpcghF3FnUKKKpBI-o"> Semester II Presentation I </a> <br />
 <a href = "https://drive.google.com/open?id=19x23Ibgk81pAxEQU5qHnHLGu0boow_Ew"> Semester II Presentation II </a>
-
+<a href = "https://drive.google.com/open?id=1OQSt7YboT6hKXQ8KJP01HSuC2kR3i-dY"> Semester II Presentation III </a>
+<a href = "https://drive.google.com/open?id=1DI2j0dA7eBR060sRE4llkCUpV5swaViB"> Semester II Presentation IV </a>
 
 # **Product Backlog**
 
-<a href = "https://drive.google.com/open?id=1j-yErsO52veA9Y_DTZx7U7PF2IQU0YmA"> Product Backlog </a>
+<a href = "https://drive.google.com/open?id=1j-yErsO52veA9Y_DTZx7U7PF2IQU0YmA"> Semester I - Product Backlog </a>
+<a href = "https://drive.google.com/open?id=1omPddDvc9MaAG87d0Vg0T77aDEvX-deT"> Semester II - Product Backlog </a>
 
 
 # **Sprints and Retrospectives**
-<a href = "https://drive.google.com/open?id=1VqTSX902hJfoptrbT3zc2PZr3V6drEUH"> Sprint I </a> <br />
-<a href = "https://drive.google.com/open?id=1JVljzuDUoDZwtp16WDHFghdQatBzt_e7"> Sprint II </a> <br />
-<a href = "https://drive.google.com/open?id=1eAVkeHna4rccZ2WGlxF1VSTlQGgtUDHi"> Sprint III </a> <br />
-<a href = "https://drive.google.com/open?id=1PT769IedCqGGlzVdUPWJ8gJyEzFv3Nbk"> Sprint IV </a>
+<a href = "https://drive.google.com/open?id=1VqTSX902hJfoptrbT3zc2PZr3V6drEUH">  Semester I - Sprint I </a> <br />
+<a href = "https://drive.google.com/open?id=1JVljzuDUoDZwtp16WDHFghdQatBzt_e7">  Semester I - Sprint II </a> <br />
+<a href = "https://drive.google.com/open?id=1eAVkeHna4rccZ2WGlxF1VSTlQGgtUDHi">  Semester I - Sprint III </a> <br />
+<a href = "https://drive.google.com/open?id=1PT769IedCqGGlzVdUPWJ8gJyEzFv3Nbk">  Semester I - Sprint IV </a> <br />
+<a href = "https://drive.google.com/open?id=15iNymMsqusek9djRrxPbWGOHC3RjRicY">  Semester II - Sprint I </a> <br />
+<a href = "https://drive.google.com/open?id=1AlukVMPcBjKlbisumJcgdNQ_kH3xQT5b">  Semester II - Sprint II </a> <br />
+<a href = "https://drive.google.com/open?id=1WM8QzeDn9Q7zqJf90wAbDuIiuwWIv1Ay">  Semester II - Sprint III </a> <br />
+<a href = "https://drive.google.com/open?id=1UYWxL2D-G585iSG_Zin_YCNtuSKfMaHH">  Semester II - Sprint IV </a> <br />
+
 
 # **Demo**
-<a href = "https://drive.google.com/open?id=10vYtmnAZupmW5xek_pQ3Htcfwy-uCzC7"> Cultural Collaboration Video </a>
+<a href = "https://drive.google.com/open?id=10vYtmnAZupmW5xek_pQ3Htcfwy-uCzC7"> Semester I - Project Demo </a>
+<a href = "https://drive.google.com/open?id=1e_3nKL0A0xCViUIkhyMmbxhWl81x5E8x">  Semester II - Sprint I Demo </a> <br />
+<a href = "https://drive.google.com/open?id=1SJFK2YSPKpR2_SaDpP40UeMW69xO6ZRi">  Semester II - Sprint II Demo </a> <br />
+<a href = "https://drive.google.com/open?id=17iCl280muUEePFov17zOqcLg8rsqZBcQ">  Semester II - Sprint III Demo </a> <br />
+
 
 # **Acceptance Criteria**
 
-<a href = "https://drive.google.com/open?id=1ZQtfKMhHV6ZtBeqoZ3p8Amr2p4NE5kmE"> Acceptance Criteria </a>
+<a href = "https://drive.google.com/open?id=1ZQtfKMhHV6ZtBeqoZ3p8Amr2p4NE5kmE"> Semester I - Acceptance Criteria </a><br/>
+<a href = "https://drive.google.com/open?id=1y0R4IFRMjh_Y2mCh-iXx_YpAcPdAP_sY"> Semester II - Acceptance Criteria </a><br/>
 
 # **User Stories**
 
@@ -59,7 +71,8 @@ Through this project people from campus can connect to each other and showcase t
 
 # **Test Cases**
 
-<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Test Cases </a>
+<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Semester I - Test Cases </a> <br/>
+<a href = "https://drive.google.com/open?id=1YQm3lgav80XIYN-iYFUEBW-2OIrl6BNG"> Semester II - Test Cases </a><br/>
 
 # **Burndown**
 
